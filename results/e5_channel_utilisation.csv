@@ -1,0 +1,7 @@
+configuration,ifg_us,incus_cu_pct,incus_cycle_us,incus_payload_eff_pct,equal_cu_pct,equal_cycle_us,equal_payload_eff_pct
+Case study of the Access paper (no monitor),4.0,99.952,100256.0,99.617,11.125,900768.0,11.087
+"Draft 1: monitor slot with one 64-bit MAC, 64-bit MAC on requests",4.0,99.94,100736.0,99.142,8.941,1125960.0,8.87
+"Revised: monitor slot with 8 pairwise 32-bit tags, 32-bit tag on requests",4.0,99.941,101240.0,98.649,8.986,1125960.0,8.87
+"Revised, gap raised to 12 us",12.0,99.822,101360.0,98.532,8.985,1126080.0,8.869
+Auth mode: 64-bit group MAC on every data frame,4.0,99.941,102008.0,97.906,9.047,1126920.0,8.862
+"Exclusion mode (SFN2 removed), group MAC on data frames",4.0,99.953,101696.0,98.183,11.275,901536.0,11.075

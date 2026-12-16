@@ -1,0 +1,21 @@
+ifg,requirement,lhs,rhs,holds
+4.0,R1a: Ft_S >= GS + Pi,2.0,2.0,True
+4.0,R1b: GE >= Ft_E + Pi,4.0,3.0,True
+4.0,R2a: GS >= Rw_S + Pi,1.0,1.0,True
+4.0,R2b: Rw_E >= GE + Pi,5.0,5.0,True
+4.0,R3: ifg >= Ft_E + Pi - GS,4.0,2.0,True
+4.0,R4: Ft_S + Pi > GB,3.0,2.9,True
+4.0,R5: min gap at a switch >= Ft_E + Pi - GS,4.0,2.0,True
+12.0,R1a: Ft_S >= GS + Pi,2.0,2.0,True
+12.0,R1b: GE >= Ft_E + Pi,4.0,3.0,True
+12.0,R2a: GS >= Rw_S + Pi,1.0,1.0,True
+12.0,R2b: Rw_E >= GE + Pi,5.0,5.0,True
+12.0,R3: ifg >= Ft_E + Pi - GS,12.0,2.0,True
+12.0,R4: Ft_S + Pi > GB,3.0,2.9,True
+12.0,R5: min gap at a switch >= Ft_E + Pi - GS,12.0,2.0,True
+,"gap bound, K_ev=1, latency=1 round(s)",6.0,9.983,
+,"gap bound, K_ev=1, latency=2 round(s)",6.0,10.964,
+,"gap bound, K_ev=2, latency=1 round(s)",8.0,11.944,
+,"gap bound, K_ev=2, latency=2 round(s)",8.0,12.925,
+,"gap bound, K_ev=3, latency=1 round(s)",11.0,14.886,
+,"gap bound, K_ev=3, latency=2 round(s)",11.0,15.866,
